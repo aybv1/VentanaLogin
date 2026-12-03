@@ -7,7 +7,7 @@ class VentanaLogin:
     def __init__(self, raiz):
         self.raiz = raiz  # Conservar referencia a la ventana principal
         self.raiz.title("Sistema de Login")
-        self.raiz.geometry("690x440")
+        self.raiz.geometry("400x200")
 
         # Variables enlazadas a los campos de captura.
         self.correo = tk.StringVar()
@@ -26,7 +26,7 @@ class VentanaLogin:
         self.txt_contrasena.grid(row=1, column=1, padx=8, pady=5)
 
         ttk.Button(formulario, text="Ingresar", command=self.intentar_ingreso).grid(
-                       row=0, column=2, padx=12
+        pady=12
                     )
 
     def intentar_ingreso(self):
