@@ -32,9 +32,3 @@ class VentanaLogin:
     def intentar_ingreso(self):
         correo = self.correo.get()
         contrasena = self.contrasena.get()
-
-    
-if __name__ == "__main__":
-        ventana = tk.Tk()  # Crear una sola raíz.
-        app = VentanaLogin(ventana)  # Construir interfaz.
-        ventana.mainloop()  # Procesar eventos.
